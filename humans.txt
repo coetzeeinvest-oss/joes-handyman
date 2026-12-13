@@ -1,0 +1,10 @@
+/* TEAM */
+Owner: Joe, Joe's Handyman
+Location: Milnerton, Cape Town, South Africa
+
+/* SITE */
+Website built & donated by LSC Software
+Link: https://liftme.co.za
+Standards: HTML5, CSS3, vanilla JavaScript
+Fonts: Fraunces and Nunito Sans (Google Fonts)
+Thanks: to Joe, for keeping the neighbourhood's little jobs ticked off.
